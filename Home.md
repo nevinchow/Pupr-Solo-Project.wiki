@@ -14,8 +14,9 @@ Photos can be uploaded by logged in users.
 * Logged in users can 
   * view their profile page
   * view all their photos 
+  * edit photos
   * delete photos
-  * browse photos uploaded by others 
+
 
 ## 3. Albums
 Albums can be created by logged in users. 
@@ -24,12 +25,6 @@ Albums can be created by logged in users.
   * move photos around from album to album
   * delete albums
 
-## 4. Comments
-Comments can be made on photos by logged in users. 
-* Logged in users can 
-  * comment on their own or other users' photos. 
-  * delete comments
-  * edit comments
 
   
 
