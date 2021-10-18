@@ -32,6 +32,5 @@ Sign up and Upload at [pupr-aa-project.herokuapp.com/](https://pupr-aa-project.h
 ### To-Do:
 * [ ] Comments
 * [ ] Search
-* [X] Multiple Sessions
 * [ ] Photo browsing
 * [ ] Tags
